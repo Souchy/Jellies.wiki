@@ -8,6 +8,7 @@ Board
 - EventBus
 
 BoardGenerator
+
 Pills
 
 
@@ -16,4 +17,7 @@ Pills
 BoardNode
 - Board board
 - TableArray<PillNode> PillNodesTable
+
 PillNode
+
+***
